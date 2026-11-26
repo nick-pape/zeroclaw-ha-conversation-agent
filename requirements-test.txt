@@ -1,3 +1,4 @@
 aiohttp>=3.9
 pytest>=8
 pytest-asyncio>=0.23
+pytest-aiohttp>=1.1
